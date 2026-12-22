@@ -1,0 +1,72 @@
+# What trawler looks for. Copy this to profile.yaml (ignored by Git) and edit
+# it. In GitHub Actions the profile comes from the TRAWLER_PROFILE secret, so
+# your keywords and pay floor stay out of the public repository:
+#   gh secret set TRAWLER_PROFILE < profile.yaml
+#
+# Terms are matched case-insensitively at word edges. For anything else, use
+# a regular expression: {name: go, pattern: '...'}.
+
+country: Kazakhstan
+utc_offset: 5
+
+# A location that names one of these is open to you.
+home_terms: [Kazakhstan, Almaty, Astana, Central Asia, CIS]
+# A location that names one of these is open to everyone.
+worldwide_terms: [worldwide, anywhere, global, globally, international, any location, all countries, any country, work from anywhere]
+# Region-scoped postings are kept but marked, since some hire only residents.
+region_terms: [Europe, European, EMEA, EU, EEA, CET, CEST, EET, Eastern Europe, Central Europe, Middle East, Asia]
+
+# Your stack. Hits in the title count three times as much as hits in the text.
+keywords:
+  - full-stack
+  - fullstack
+  - full stack
+  - backend
+  - frontend
+  - typescript
+  - javascript
+  - react
+  - next.js
+  - nextjs
+  - node.js
+  - nodejs
+  - golang
+  - {name: go, pattern: '(?:^|[^\w-])Go(?:$|[^\w-])'}
+  - python
+  - postgres
+  - postgresql
+  - docker
+  - kubernetes
+  - terraform
+  - aws
+  - gcp
+  - google cloud
+  - azure
+  - ci/cd
+  - github actions
+  - devops
+  - linux
+  - llm
+  - ai agents
+  - agentic
+  - claude
+  - openai
+
+# A posting's title must contain one of these.
+role_titles: [engineer, developer, programmer, devops, sre, site reliability, full-stack, fullstack, full stack, backend, back-end, frontend, front-end, platform, infrastructure, cloud, software, web]
+# Titles with any of these are skipped.
+exclude_titles: [manager, director, head of, principal, staff, vp, vice president, chief, intern, internship, sales, sales engineer, solutions engineer, account executive, marketing, recruiter, recruiting, talent, designer, data scientist, analyst, researcher, research scientist, counsel, legal, accountant, finance, payroll, customer success, support specialist, ios, android, embedded, firmware, hardware, qa, quality assurance, sdet]
+
+# Full-time roles are kept, labelled, and ranked below contract, freelance
+# and part-time ones. Set false to drop them.
+include_full_time: true
+# Only applied when a posting states pay. 15 USD/h is about 2,600 USD a month
+# full-time.
+min_hourly_usd: 15
+max_age_days: 30
+min_score: 5
+max_messages_per_run: 8
+
+# Himalayas searches for jobs open to residents of `country`, one search per
+# query.
+himalayas_queries: [full stack, backend, frontend, devops, cloud engineer, react, typescript, golang]

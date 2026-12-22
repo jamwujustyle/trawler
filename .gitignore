@@ -1,0 +1,5 @@
+/trawler
+/bin/
+profile.yaml
+.env
+*.local.yaml

@@ -1,0 +1,59 @@
+# Company job boards polled on every run, in addition to Remotive, Remote OK,
+# Jobicy, Himalayas and Hacker News "Who is hiring".
+#
+# ats is greenhouse, lever, ashby, recruitee or personio. slug is the board
+# name from the company's job page URL:
+#   job-boards.greenhouse.io/<slug>   jobs.lever.co/<slug>   jobs.ashbyhq.com/<slug>
+#   <slug>.recruitee.com              <slug>.jobs.personio.de
+# Lever boards hosted in the EU need region: eu.
+#
+# Seeded on 2026-12-22 with companies whose boards listed remote roles
+# outside the US at the time.
+
+- {name: Canonical, ats: greenhouse, slug: canonical}
+- {name: GitLab, ats: greenhouse, slug: gitlab}
+- {name: Mozilla, ats: greenhouse, slug: mozilla}
+- {name: Grafana Labs, ats: greenhouse, slug: grafanalabs}
+- {name: Chainguard, ats: greenhouse, slug: chainguard}
+- {name: Wikimedia Foundation, ats: greenhouse, slug: wikimedia}
+- {name: Bitwarden, ats: greenhouse, slug: bitwarden}
+- {name: Storyblok, ats: greenhouse, slug: storyblok}
+- {name: Sourcegraph, ats: greenhouse, slug: sourcegraph91}
+- {name: Brave, ats: greenhouse, slug: brave}
+- {name: Netlify, ats: greenhouse, slug: netlify}
+- {name: StackBlitz, ats: greenhouse, slug: stackblitz}
+- {name: Cockroach Labs, ats: greenhouse, slug: cockroachlabs}
+- {name: PlanetScale, ats: greenhouse, slug: planetscale}
+- {name: Binance, ats: greenhouse, slug: binance}
+- {name: Bybit, ats: greenhouse, slug: bybit}
+- {name: Consensys, ats: greenhouse, slug: consensys}
+- {name: Aptos Labs, ats: greenhouse, slug: aptoslabs}
+
+- {name: n8n, ats: ashby, slug: n8n}
+- {name: ElevenLabs, ats: ashby, slug: elevenlabs}
+- {name: Sanity, ats: ashby, slug: sanity}
+- {name: Linear, ats: ashby, slug: linear}
+- {name: Replit, ats: ashby, slug: replit}
+- {name: Deepgram, ats: ashby, slug: deepgram}
+- {name: Coder, ats: ashby, slug: coder}
+- {name: Oyster, ats: ashby, slug: oyster}
+- {name: Resend, ats: ashby, slug: resend}
+- {name: Semgrep, ats: ashby, slug: semgrep}
+- {name: Synthesia, ats: ashby, slug: synthesia}
+- {name: PostHog, ats: ashby, slug: posthog}
+- {name: Railway, ats: ashby, slug: railway}
+- {name: Checkly, ats: ashby, slug: checkly}
+- {name: Prefect, ats: ashby, slug: prefect}
+- {name: Buffer, ats: ashby, slug: buffer}
+- {name: Help Scout, ats: ashby, slug: helpscout}
+- {name: Lovable, ats: ashby, slug: lovable}
+- {name: Socket, ats: ashby, slug: socket}
+- {name: Alchemy, ats: ashby, slug: alchemy}
+- {name: Circle, ats: ashby, slug: circle}
+- {name: Nethermind, ats: ashby, slug: nethermind}
+- {name: OpenSea, ats: ashby, slug: opensea}
+- {name: Hostinger, ats: ashby, slug: hostinger}
+
+- {name: Kinsta, ats: lever, slug: kinsta}
+
+- {name: Bitfinex, ats: recruitee, slug: bitfinex}
